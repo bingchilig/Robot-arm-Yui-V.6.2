@@ -1,0 +1,4 @@
+numpy>=1.24
+opencv-python>=4.9,<4.13
+pyserial>=3.5,<4.0
+lerobot==0.4.4

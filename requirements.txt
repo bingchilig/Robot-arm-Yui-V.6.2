@@ -1,0 +1,6 @@
+numpy>=1.24
+opencv-python>=4.9,<4.13
+pyserial>=3.5,<4.0
+torch>=2.10.0,<2.11.0
+torchvision>=0.25.0,<0.26.0
+lerobot==0.4.4
